@@ -33,6 +33,15 @@ const SERVICES = [
 
 const PROJECTS = [
   {
+    title: "Catlas",
+    category: "EdTech · Campus Navigation · Web App",
+    year: "2026",
+    url: "https://catlas-five.vercel.app",
+    desc: "A campus navigation platform for Nigerian universities that helps students and visitors find locations, explore building details, and follow live guided routes across campus.",
+    img: "https://raw.githubusercontent.com/phadecoh8/Catlas/main/figs/App.png",
+    alt: "Catlas — campus navigation app interface",
+  },
+  {
     title: "Fildtek",
     category: "Product Design · UI/UX · Brand",
     year: "2026",
